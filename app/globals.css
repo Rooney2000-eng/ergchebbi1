@@ -1,0 +1,41 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans), system-ui, sans-serif;
+  background: #080808;
+}
+
+h1,
+h2,
+h3,
+h4 {
+  font-family: var(--font-display), var(--font-sans), serif;
+}
+
+[dir='rtl'] {
+  font-family: var(--font-arabic), var(--font-sans), sans-serif;
+}
+
+[dir='rtl'] h1,
+[dir='rtl'] h2,
+[dir='rtl'] h3,
+[dir='rtl'] h4 {
+  font-family: var(--font-arabic), var(--font-sans), sans-serif;
+}
+
+::selection {
+  background: rgba(251, 191, 36, 0.3);
+  color: white;
+}
+
+img {
+  display: block;
+}
